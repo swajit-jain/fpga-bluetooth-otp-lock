@@ -1,0 +1,32 @@
+# Kept locally, not published
+docs/
+media/
+
+# Quartus build output
+quartus/db/
+quartus/incremental_db/
+quartus/output_files/
+quartus/simulation/
+quartus/*.rpt
+quartus/*.summary
+!quartus/password_lock_top.fit.summary
+quartus/*.smsg
+quartus/*.done
+quartus/*.jdi
+quartus/*.sld
+quartus/*.qws
+quartus/*.cdf
+quartus/*.sof
+quartus/*.pin
+quartus/*.qdf
+quartus/*.bak
+
+# ModelSim output
+work/
+modelsim/work/
+transcript
+*.wlf
+wlft*
+*.vcd
+*.cr.mti
+*.bak
